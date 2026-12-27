@@ -12,5 +12,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font: 500 18px/1.55 'Red Hat Display Variable', sans-serif;
+  font:
+    500 18px/1.55 'Red Hat Display Variable',
+    sans-serif;
 }
