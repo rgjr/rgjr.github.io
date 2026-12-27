@@ -128,7 +128,7 @@ I'm a full-stack engineer with 9+ years in fintech, logistics, healthcare, and S
 
 **Backend: "I've built backends for 9+ years."**
 - WeStack: Founding backend engineer, working in Node.js, TypeScript, and PostgreSQL
-- UpKeep: Replaced REST endpoints with GraphQL, and ran the AWS environments
+- UpKeep: Replaced REST endpoints with GraphQL, and helped run the AWS environments
 - Optima Tax Relief: Built public API endpoints and the AWS infrastructure behind them
 - Hart: Designed and built a pipeline that processed product usage data
 
@@ -143,16 +143,16 @@ I'm a full-stack engineer with 9+ years in fintech, logistics, healthcare, and S
 - Healthcare: Hart: maintained HIPAA-covered patient records and live vitals from Bluetooth heart and blood pressure monitors in a custom CRM
 - E-commerce: Improving: synced customer orders between merchant platforms in real time
 
-**Team leadership: "I've led two teams, across locations."**
-- OneRail: Led two cross-functional teams of six to eight developers
+**Team leadership: "I've led two engineering teams."**
+- OneRail: Led two different cross-functional teams, each with six to eight developers
 - Day to day: One-on-ones, mentoring, code reviews, planning, and pair programming
 - codeSpark: Led the rebuild of legacy servers in Node.js
 
 **Legacy systems: "I replace old systems, and keep them running until then."**
 - UpKeep: Replaced legacy REST endpoints with GraphQL
 - codeSpark: Led the rebuild of legacy servers in Node.js
-- Verys: Overhauled the Tespa Compete esports site, front end and back end
-- Hart: Solely responsible for a legacy health records system
+- Verys: Overhauled the Blizzard Tespa Compete esports site, front end and back end
+- Hart: Solely responsible for maintaining and improving a legacy health records system
 
 ### Projects
 
