@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Header } from './components/Header';
 import { TopicPicker } from './components/TopicPicker';
 import { Answer } from './components/Answer';
+import { Projects } from './components/Projects';
 import { topics, type TopicKey } from './content';
 import styles from './App.module.css';
 
@@ -17,6 +18,7 @@ export const App = () => {
           <TopicPicker selected={topic} onSelect={setTopic} />
           {selectedTopic && <Answer topic={selectedTopic} />}
         </div>
+        <Projects />
       </main>
     </>
   );
