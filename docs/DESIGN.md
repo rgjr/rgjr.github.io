@@ -107,7 +107,7 @@ Each is at least 54px tall, with 18px side padding, left-aligned text, a 1px `--
 - **Main button:** `--accent` fill, `--bg` text, weight 800, 13px by 24px padding, 4px corners, no underline. Used only for the live demo.
 - **Text link:** `--ink`, underlined. In projects, weight 800.
 - **Hover:** the underline thickens to 3px.
-- **Keyboard focus:** 3px outline in the element's text color, 4px away from it.
+- **Keyboard focus:** 3px outline in `--ink`, 4px away from the element.
 
 ### Footer
 - Line on the left and email on the right, 48px apart. They stack on a phone.
