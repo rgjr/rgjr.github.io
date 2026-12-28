@@ -16,3 +16,12 @@ body {
     500 18px/1.55 'Red Hat Display Variable',
     sans-serif;
 }
+
+a:hover {
+  text-decoration-thickness: 3px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 4px;
+}
