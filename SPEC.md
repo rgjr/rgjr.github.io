@@ -82,7 +82,7 @@ These extra links also open a topic, and the address stays as typed until the vi
 - The first visit follows the visitor's system setting. After they use the button, remember their choice.
 - Apply the theme in a small inline script in `<head>`, so the wrong colors never flash.
 - Wrap `localStorage` in try/catch. The button must still work when storage is blocked.
-- The button names what it switches to: "Light mode" or "Dark mode".
+- The button shows an icon for what it switches to: a sun in dark mode, a moon in light mode. Its accessible name says the same: "Light mode" or "Dark mode".
 
 ## 7. Content
 
