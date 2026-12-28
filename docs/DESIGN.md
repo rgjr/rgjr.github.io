@@ -74,7 +74,8 @@ Red Hat Display everywhere.
 - Links are underlined, with 10px of padding above and below.
 
 ### ThemeButton
-- At least 44px tall, 18px side padding, 2px `--line` border, 4px corners, no fill.
+- A 20px sun or moon icon in `--ink`, centered in a 44px square.
+- 2px `--line` border, 4px corners, no fill.
 
 ### TopicPicker
 - Intro: at most 34 characters wide, 28px below it.
