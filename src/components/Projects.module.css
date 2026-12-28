@@ -1,0 +1,19 @@
+.panel {
+  background: var(--panel);
+}
+
+.columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 56px 72px;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 72px clamp(20px, 4vw, 40px);
+}
+
+.others {
+  display: grid;
+  flex: 1 1 280px;
+  align-content: start;
+  gap: 56px;
+}
