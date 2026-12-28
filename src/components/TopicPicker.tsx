@@ -1,4 +1,4 @@
-import { intro, TopicKey, topics } from '../content';
+import { intro, topics, type TopicKey } from '../content';
 
 interface TopicPickerProps {
   selected: TopicKey;
