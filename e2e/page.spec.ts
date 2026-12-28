@@ -7,7 +7,10 @@ test('a saved theme overrides the system theme', async ({ page }) => {
   await page.getByRole('button', { name: 'Light mode' }).click();
   await page.reload();
 
-  await expect(page.locator('html')).toHaveCSS('color-scheme', 'light');
+  await expect(page.locator('body')).toHaveCSS(
+    'background-color',
+    'rgb(240, 240, 240)'
+  );
   await expect(page.getByRole('button', { name: 'Dark mode' })).toBeVisible();
 });
 
