@@ -1,0 +1,24 @@
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px 48px;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 64px clamp(20px, 4vw, 40px) 72px;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.footer a {
+  padding: 6px 0;
+  color: var(--accent);
+  font-size: 21px;
+  font-weight: 700;
+}
