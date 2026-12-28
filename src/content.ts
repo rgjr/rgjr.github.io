@@ -31,7 +31,7 @@ export const topics: Topic[] = [
   {
     key: 'integrations',
     name: 'Integrations',
-    answer: "It's most of what I do.",
+    answer: 'It’s most of what I do.',
     evidence: [
       {
         where: 'WeStack',
@@ -50,7 +50,7 @@ export const topics: Topic[] = [
   {
     key: 'backend',
     name: 'Backend',
-    answer: "I've built backends for 9+ years.",
+    answer: 'I’ve built backends for 9+ years.',
     evidence: [
       {
         where: 'WeStack',
@@ -92,7 +92,7 @@ export const topics: Topic[] = [
   {
     key: 'industry',
     name: 'Industry experience',
-    answer: "I've worked in fintech, logistics, and healthcare.",
+    answer: 'I’ve worked in fintech, logistics, and healthcare.',
     evidence: [
       {
         where: 'Fintech',
@@ -115,7 +115,7 @@ export const topics: Topic[] = [
   {
     key: 'leadership',
     name: 'Team leadership',
-    answer: "I've led two engineering teams.",
+    answer: 'I’ve led two engineering teams.',
     evidence: [
       {
         where: 'OneRail',
@@ -157,7 +157,7 @@ export const topics: Topic[] = [
 ];
 
 export const intro =
-  "I'm a full-stack engineer with 9+ years in fintech, logistics, healthcare, and SaaS.";
+  'I’m a full-stack engineer with 9+ years in fintech, logistics, healthcare, and SaaS.';
 
 export const links = {
   resume: '/raul-gutierrez-resume.pdf',
