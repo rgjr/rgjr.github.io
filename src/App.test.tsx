@@ -1,7 +1,8 @@
 import '@testing-library/jest-dom/vitest';
-import { cleanup, render, screen } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, expect, test } from 'vitest';
 import { App } from './App';
+import { topics } from './content';
 
 afterEach(cleanup);
 
@@ -29,4 +30,25 @@ test.each([
   expect(
     screen.getByRole('button', { name, pressed: true })
   ).toBeInTheDocument();
+});
+
+test.each(topics)(
+  'choosing $name shows its answer and evidence',
+  ({ name, answer, evidence }) => {
+    render(<App />);
+    fireEvent.click(screen.getByRole('button', { name }));
+
+    expect(screen.getByText(answer)).toBeInTheDocument();
+    evidence.forEach(({ what }) => {
+      expect(screen.getByText(what)).toBeInTheDocument();
+    });
+  }
+);
+
+test('choosing a topic updates the link', () => {
+  window.history.replaceState(null, '', '/');
+  render(<App />);
+  fireEvent.click(screen.getByRole('button', { name: 'Backend' }));
+
+  expect(window.location.search).toBe('?for=backend');
 });
