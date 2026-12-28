@@ -1,0 +1,8 @@
+.columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px 72px;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 56px clamp(20px, 4vw, 40px) 80px;
+}

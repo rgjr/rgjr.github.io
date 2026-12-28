@@ -1,4 +1,5 @@
 import { type Topic } from '../content';
+import styles from './Answer.module.css';
 
 interface AnswerProps {
   topic: Topic;
@@ -6,7 +7,7 @@ interface AnswerProps {
 
 export const Answer = ({ topic }: AnswerProps) => {
   return (
-    <div aria-live="polite">
+    <div className={styles.answer} aria-live="polite">
       <p>{topic.answer}</p>
       <dl>
         {topic.evidence.map((item) => (
