@@ -1,0 +1,37 @@
+.picker {
+  flex: 1 1 280px;
+}
+
+.picker p {
+  max-width: 34ch;
+  margin: 0 0 28px;
+}
+
+.picker h1 {
+  margin: 0 0 18px;
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.picker button {
+  display: block;
+  width: 100%;
+  min-height: 54px;
+  padding: 0 18px;
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: 20px;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+
+.picker button[aria-pressed='true'] {
+  background: var(--accent);
+  color: var(--bg);
+}

@@ -1,1 +1,40 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name="theme-color" content="#000000"><link rel="manifest" href="/manifest.json"><link rel="shortcut icon" href="/favicon.ico"><title>Raul Gutierrez | Full Stack Dev</title><link href="/static/css/main.3f8f08c5.css" rel="stylesheet"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div><script type="text/javascript" src="/static/js/main.432342b8.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      try {
+        const theme = localStorage.getItem('theme');
+        if (theme === 'dark' || theme === 'light') {
+          document.documentElement.style.colorScheme = theme;
+        }
+      } catch {
+        // Storage is blocked, so follow the system setting.
+      }
+    </script>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta
+      name="description"
+      content="Full-stack engineer with 9+ years in fintech, logistics, healthcare, and SaaS."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://rgjr.github.io/" />
+    <meta property="og:title" content="Raul Gutierrez" />
+    <meta
+      property="og:description"
+      content="Full-stack engineer with 9+ years in fintech, logistics, healthcare, and SaaS."
+    />
+    <meta
+      property="og:image"
+      content="https://rgjr.github.io/social-preview.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Raul Gutierrez</title>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

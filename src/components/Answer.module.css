@@ -1,0 +1,40 @@
+.answer {
+  flex: 2 1 460px;
+}
+
+.answer p {
+  margin: 0 0 32px;
+  color: var(--accent);
+  font-size: clamp(32px, 4.2vw, 54px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+}
+
+.answer dl {
+  margin: 0;
+}
+
+.answer dl div {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 28px;
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+}
+
+.answer dt {
+  flex: 0 0 150px;
+  font-weight: 800;
+}
+
+.answer dd {
+  flex: 1 1 260px;
+  margin: 0;
+}
+
+@media (min-width: 880px) {
+  .answer {
+    min-height: 520px;
+  }
+}

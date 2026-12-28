@@ -1,0 +1,17 @@
+.card h2 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.card p {
+  margin: 14px 0 12px;
+}
+
+.card a {
+  display: inline-block;
+  padding: 10px 0;
+  color: inherit;
+  font-weight: 800;
+}
