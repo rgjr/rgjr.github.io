@@ -1,11 +1,16 @@
+import { useState } from 'react';
 import { Header } from './components/Header';
+import { TopicPicker } from './components/TopicPicker';
+import { type TopicKey } from './content';
 
 export const App = () => {
+  const [topic, setTopic] = useState<TopicKey>('integrations');
+
   return (
     <>
       <Header />
       <main>
-        <h1>Raul Gutierrez</h1>
+        <TopicPicker selected={topic} onSelect={setTopic} />
       </main>
     </>
   );
