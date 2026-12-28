@@ -1,4 +1,5 @@
 import { intro, topics, type TopicKey } from '../content';
+import styles from './TopicPicker.module.css';
 
 interface TopicPickerProps {
   selected: TopicKey;
@@ -7,7 +8,7 @@ interface TopicPickerProps {
 
 export const TopicPicker = ({ selected, onSelect }: TopicPickerProps) => {
   return (
-    <div>
+    <div className={styles.picker}>
       <p>{intro}</p>
       <h1>What are you hiring for?</h1>
       {topics.map((topic) => (

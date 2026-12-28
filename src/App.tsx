@@ -3,6 +3,7 @@ import { Header } from './components/Header';
 import { TopicPicker } from './components/TopicPicker';
 import { Answer } from './components/Answer';
 import { topics, type TopicKey } from './content';
+import styles from './App.module.css';
 
 export const App = () => {
   const [topic, setTopic] = useState<TopicKey>('integrations');
@@ -12,8 +13,10 @@ export const App = () => {
     <>
       <Header />
       <main>
-        <TopicPicker selected={topic} onSelect={setTopic} />
-        {selectedTopic && <Answer topic={selectedTopic} />}
+        <div className={styles.columns}>
+          <TopicPicker selected={topic} onSelect={setTopic} />
+          {selectedTopic && <Answer topic={selectedTopic} />}
+        </div>
       </main>
     </>
   );
