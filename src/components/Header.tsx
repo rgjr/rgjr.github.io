@@ -1,4 +1,4 @@
-import { links } from './content';
+import { links } from '../content';
 import { ThemeButton } from './ThemeButton';
 import styles from './Header.module.css';
 
