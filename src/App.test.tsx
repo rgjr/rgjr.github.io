@@ -2,7 +2,7 @@ import '@testing-library/jest-dom/vitest';
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, expect, test } from 'vitest';
 import { App } from './App';
-import { topics } from './content';
+import { projects, topics } from './content';
 
 afterEach(cleanup);
 
@@ -51,4 +51,13 @@ test('choosing a topic updates the link', () => {
   fireEvent.click(screen.getByRole('button', { name: 'Backend' }));
 
   expect(window.location.search).toBe('?for=backend');
+});
+
+test('shows only published projects', () => {
+  render(<App />);
+
+  projects.forEach(({ name, published }) => {
+    const headings = screen.queryAllByRole('heading', { name });
+    expect(headings).toHaveLength(published ? 1 : 0);
+  });
 });
