@@ -3,9 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      try {
+        const theme = localStorage.getItem('theme');
+        if (theme === 'dark' || theme === 'light') {
+          document.documentElement.style.colorScheme = theme;
+        }
+      } catch {
+        // Storage is blocked, so follow the system setting.
+      }
+    </script>
     <link rel="icon" href="/favicon.ico" />
     <title>Raul Gutierrez</title>
   </head>
+
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
