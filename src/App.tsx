@@ -4,11 +4,14 @@ import { TopicPicker } from './components/TopicPicker';
 import { Answer } from './components/Answer';
 import { Projects } from './components/Projects';
 import { Footer } from './components/Footer';
-import { topics, type TopicKey } from './content';
+import { topics } from './content';
+import { topicFromUrl } from './topicFromUrl';
 import styles from './App.module.css';
 
 export const App = () => {
-  const [topic, setTopic] = useState<TopicKey>('integrations');
+  const [topic, setTopic] = useState(() =>
+    topicFromUrl(window.location.search)
+  );
   const selectedTopic = topics.find(({ key }) => key === topic);
 
   return (
