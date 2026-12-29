@@ -63,7 +63,7 @@ Vite's `base` is `'/'`. No router, state library, or component library.
 ### Topic picker
 
 - Integrations is selected by default.
-- Choosing a topic updates the URL, for example `/?for=backend`. Opening that link starts on that topic, so Raul can send each employer a tailored link.
+- Choosing a topic updates the URL, for example `/?for=backend`. Opening that link starts on that topic.
 - An unknown topic falls back to Integrations.
 - Update the URL with `history.replaceState`, so the Back button still leaves the site.
 - Topics are real buttons with `aria-pressed`. The answer area is an `aria-live="polite"` region.
@@ -173,7 +173,7 @@ Code: `https://github.com/rgjr/multi-docker`
 - GitHub: `https://github.com/rgjr`
 - LinkedIn: `https://www.linkedin.com/in/rgutierrez`
 - Email: `rdgutierrez@gmail.com`
-- Resume: `/raul-gutierrez-resume.pdf`, stored in `public/`. Remove the phone number from this public copy.
+- Resume: `/raul-gutierrez-resume.pdf`, stored in `public/`.
 
 ## 8. Quality
 
